@@ -1,18 +1,41 @@
 ##  Hi, I'm Kemalatdinova Gùljayna 
 **kemalatdinova/kemalatdinova**
-<img src="">
-<!--
-is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Web Developer Student
+
+---
+
+
+
+- 🎓 I am a student at 
+- 💻 I am currently learning **HTML5** and **CSS3**  
+- ⚡ I love solving logic puzzles and building "hacker-style" web projects  
+- 🌍 Based in **Karakalpakstan, Uzbekistan**
+
+---
+
+### 🚀 Skills:
+
+- 🌐 HTML5  
+- 🎨 CSS3  
+
+
+---
+
+### 📊 Goals:
+
+- 🔥 Become a professional Front-end Developer  
+- 🚀 Build awesome websites  
+- 💡 Learn JavaScript soon  
+
+---
+
+### 📫 Contact Me:
+
+
+- 📱 Telegram: @guljayna  
+
+---
+
+⭐ Thanks for visiting my profile!
